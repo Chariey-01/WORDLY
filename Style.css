@@ -1,0 +1,161 @@
+body {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, rgb(3, 74, 135), rgb(186, 61, 123));
+
+}
+
+.header {
+  background-color: #390750;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 12px;
+  padding-bottom: 1px;
+}
+
+.title {
+  font-size: 2rem;
+  color: #006f7e;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+.navBar {
+  display: flex;
+}
+
+.navBar button {
+  background: rgb(32, 184, 218);
+  color: rgb(6, 6, 48);
+
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.navBar button:hover {
+  background: #7c83fd;
+  color: #1a1a2e;
+}
+
+.searchSection {
+  text-align: center;
+  padding: 50px 30px 40px;
+}
+
+.searchSection h2 {
+  font-size: 1.5rem;
+  color: black;
+  margin-bottom: 20px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
+}
+
+#searchForm {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+#wordInput {
+  padding: 12px 20px;
+  width: 320px;
+  border: 2px solid #ccc;
+  border-radius: 25px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #390b4f;
+  transition: border-color 0.2s;
+}
+
+#wordInput:focus {
+  border-color: darkgray;
+}
+
+#searchForm button {
+  padding: 8px 18px;
+  background-color: #7c83fd;
+  color: black;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#searchForm button:hover {
+  background-color: #5a62e8;
+  margin-bottom: 10px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 20px 40px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.wordDetails {
+  background: #2e024e;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  min-height: 200px;
+  color: hsl(240, 7%, 89%);
+}
+
+.wordDetails p {
+  color: rgb(249, 218, 194);
+  font-style: italic;
+}
+
+.sidebar {
+  background: #390240;
+  padding: 24px 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: stretch;
+}
+
+#audioBtn {
+  padding: 12px;
+  background: #7c83fd;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+#audioBtn:hover {
+  background: #5a62e8;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* making it responsive */
+@media (max-width: 620px) {
+  .content {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+  }
+
+  #wordInput {
+    width: 200px;
+  }
+}

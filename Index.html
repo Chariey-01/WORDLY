@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPA.Wordly</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+  <header class="header">
+
+    <h1 class="title">WORDLY</h1>
+    <!-- //Navigation Bar -->
+    <div class="navBar">
+      <button id="dashboard">Dashboard</button>
+      <button id="account">Account</button>
+      <button id="settings">Settings</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- //search Bar -->
+    <section class="searchSection">
+      <h2>Search any English word</h2>
+      <form id="searchForm">
+        <input type="text" id="wordInput" placeholder="Enter word to search....">
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- //results -->
+    ,<section class="content">
+      <div class="wordDetails" id="results">
+        <p>Your word definition will appear here...</p>
+      </div>
+
+      <!-- //dynamic content(audio button) -->
+      <aside class="sidebar">
+        <button id="audioBtn">Pronunciation</button>
+        <p id="error" class="error"></p>
+      </aside>
+    </section>
+
+  </main>
+  <script src="Index.js"></script>
+</body>
+
+</html>
